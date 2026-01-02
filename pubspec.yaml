@@ -1,0 +1,73 @@
+name: flamusic
+description: "FlaMusic - A beautiful Flutter music player app."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Audio
+  audio_service: ^0.18.15
+  just_audio: ^0.9.46
+  audio_session: ^0.1.25
+
+  # Device Integration
+  permission_handler: ^11.4.0
+  device_info_plus: ^10.1.2
+
+  # Storage
+  path_provider: ^2.1.4
+  sqflite: ^2.3.3+2
+  shared_preferences: ^2.2.3
+  
+  # YouTube Download & HTTP
+  dio: ^5.4.0
+  http: ^1.2.0
+  process_run: ^0.14.2
+  
+  # File System
+  path: ^1.9.0
+  
+  # Utils
+  uuid: ^4.3.3
+  cached_network_image: ^3.3.1
+  flutter_local_notifications: ^19.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icons/icon.png"
+  windows:
+    generate: true
+    image_path: "assets/icons/icon.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/icons/icon.png"
